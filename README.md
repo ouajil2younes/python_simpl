@@ -11,3 +11,4 @@ This repository contains my Python exercises while learning Python.
 ## How to run
 Run any Python file with:
 python ex1.py
+
